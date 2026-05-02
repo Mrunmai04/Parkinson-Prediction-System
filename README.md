@@ -149,3 +149,10 @@ Database : 🐬 MySQL
 
 <img width="1858" height="742" alt="Screenshot 2026-03-08 185108" src="https://github.com/user-attachments/assets/e8510dbe-d27e-4d5a-833a-fdc3fa06b0da" />
 
+## 🧠 Model Weights
+Due to GitHub file size limitations, the trained models are hosted in the [Releases](https://github.com/Mrunmai04/Parkinson-Prediction-System/releases) section.
+
+**To run the project:**
+1. Download `best_mri_cnn.h5`, `best_spiral_cnn.h5`, `brain_classifier.pth`, and `drawing_gatekeeper.pth`.
+2. Place these four files inside the `Backend/models/` directory.
+
