@@ -5,8 +5,8 @@ const TeamSection = () => {
   const team = [
     {
       name: "Vrushali Rathod",
-      role: "Backend Developer & ML Engineer",
-      description: "Specialized in machine learning model development and Flask API integration",
+      role: "Backend Developer",
+      description: "Specialized in secure server-side logic and Flask API orchestration",
       initials: "VR",
       color: "from-primary to-secondary",
     },
@@ -26,8 +26,8 @@ const TeamSection = () => {
     },
     {
       name: "Mrunmai Tippat",
-      role: "UI/UX Designer",
-      description: "Designing intuitive and accessible healthcare interfaces",
+      role: "Machine Learning Engineer",
+      description: "Specialized in deep learning model development, parameter tuning, and training loops",
       initials: "MT",
       color: "from-primary to-accent",
     },
